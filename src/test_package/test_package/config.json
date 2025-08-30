@@ -1,0 +1,7 @@
+{
+  "documentId": "597ab8635cbe47de6f91701d",
+  "outputFormat": "urdf",
+  "packageName": "test_package/test_package",
+  "robotName": "tel_bot",
+  "assemblyName": "telenex_diffbot_v1"
+}

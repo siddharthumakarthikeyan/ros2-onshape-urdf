@@ -1,0 +1,13 @@
+{
+    "configuration": "default",
+    "documentId": "597ab8635cbe47de6f91701d",
+    "documentMicroversion": "1786df54b8f40a2c7572d5fb",
+    "elementId": "4f888215c99fe467118376da",
+    "fullConfiguration": "default",
+    "id": "MvYh3mAokcomigZhZ",
+    "isStandardContent": false,
+    "name": "lidar <1>",
+    "partId": "JHD",
+    "suppressed": false,
+    "type": "Part"
+}
